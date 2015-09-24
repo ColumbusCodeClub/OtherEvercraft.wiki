@@ -1,7 +1,7 @@
 #Welcome to OtherEvercraft#
 
 ##Requirements##
-This kata was created by user guyroyse and can be found at (guyroyse/evercraft-kata)[https://github.com/guyroyse/evercraft-kata]
+This kata was created by user guyroyse and can be found at [guyroyse/evercraft-kata](https://github.com/guyroyse/evercraft-kata)
 
 ##Building Project##
 To get started, clone the project and then from the root directory of the project run the command
